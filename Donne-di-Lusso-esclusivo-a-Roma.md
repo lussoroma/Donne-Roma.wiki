@@ -1,66 +1,35 @@
-#  Escort Roma
+![Donne Roma cover](https://github.com/lussoroma/Donne-Roma/raw/main/donne-roma-cover.png)
 
-## Descrizione
-**Escort Roma** è un servizio dedicato a offrire esperienze di lusso e raffinatezza nella splendida città di Roma. Il nostro obiettivo è garantire incontri esclusivi che combinano eleganza e discrezione. In questo repository, troverai risorse e documentazione su come accedere ai nostri servizi e scoprire tutto ciò che Roma ha da offrire.
-![Escort Roma](https://2.gravatar.com/userimage/255181793/9716aca7e59fc26c2005362fc8e0210c?size=512)
-## Contenuti del Repository
-- **Documentazione**: Guide e informazioni sui servizi di Escort Roma.
-- **Risorse**: Materiale e dettagli utili per i clienti.
-- **Aggiornamenti**: Novità e aggiornamenti sul servizio.
+Questa pagina raccoglie materiali editoriali e riferimenti pubblici dedicati a Roma. Nasce come estensione del progetto **Donne Roma**, con l'obiettivo di mantenere una presenza digitale ordinata, leggibile e facile da verificare.
 
-## Contatti
-- **Sito Web**: [Escort Roma](https://www.escorta.com/escorts/roma)
-- **Email**: romalusso101@gmail.com
-- **Indirizzo**: Via Tor de' Conti, 22-16, 00184 Roma RM, Italia
+Non è una vetrina costruita su promesse generiche. È uno spazio essenziale, pensato per presentare il progetto con un tono sobrio e per collegare soltanto le risorse che hanno un ruolo chiaro.
 
-## Social Media
-- [X.com](https://x.com/LussoRoma)
-- [Pinterest](https://www.pinterest.com/lussoroma/)
-- [Flipboard](https://flipboard.com/@LussoRoma/)
-- [Gab](https://gab.com/LussoRoma)
-- [Band](https://band.us/@lussoroma)
-- [Pawoo](https://pawoo.net/@lussoroma)
-- [Muckrack](https://muckrack.com/lusso-roma)
-- [Flickr](https://www.flickr.com/people/lussoroma/)
-- [Vimeo](https://vimeo.com/lussoroma)
-- [Linktree](https://linktr.ee/lussoroma)
-- [Behance](https://www.behance.net/lussoroma)
-- [Beacons](https://beacons.ai/lussoroma)
-- [Dribbble](https://dribbble.com/lussoroma)
-- [Scholastica](https://app.scholasticahq.com/scholars/325155-di-lusso-roma)
-- [Gitee](https://gitee.com/romalusso)
-- [OpenGroup](https://community.opengroup.org/famiplants)
-- [MiniFactory](https://www.myminifactory.com/users/LussoRoma)
-- [Issuu](https://issuu.com/lussoroma)
-- [Leetchi](https://www.leetchi.com/c/incontri-di-lusso-a-roma-6593758)
-- [PubHTML5](https://pubhtml5.com/homepage/ubrrz/)
-- [Conecta](https://conecta.bio/lussoroma)
-- [Lnk.bio](https://lnk.bio/lussodiroma)
-- [Taplink](https://taplink.cc/lussoroma)
-- [Linkr](https://linkr.bio/lussoroma)
-- [Linkfly](https://linkfly.to/lussoroma)
-- [AllMyLinks](https://allmylinks.com/lussoroma)
-- [Heylink](https://heylink.me/lussoroma)
-- [Exibart](https://www.exibart.com/community/lussoroma/profile/)
-- [Doyoubuzz](https://www.doyoubuzz.com/lusso-roma)
-- [Bibrave](https://www.bibrave.com/users/244943)
-- [Seriouslyfish](https://www.seriouslyfish.com/forums/users/LussoRoma)
-- [Ethiovisit](https://www.ethiovisit.com/myplace/LussoRoma)
-- [Bark](https://www.bark.com/en/us/company/lussoroma/qq0YL/)
-- [Bio](https://bio.link/lussoroma)
-- [Direct.me](https://direct.me/lussoroma)
-- [Li.sten.to](https://li.sten.to/lussoroma)
-- [Tap.bio](https://tap.bio/@lussoroma)
-- [Iniuria](https://www.iniuria.us/forum/member.php?464392-LussoRoma)
-- [Spotify](https://podcasters.spotify.com/pod/show/lusso-roma)
-- [Vagrant](https://app.vagrantup.com/lussoroma)
-- [Are.na](https://www.are.na/lusso-roma/incontri-di-lusso-a-roma)
-- [Boosty](https://boosty.to/lussoroma)
-- [Coderwall](https://coderwall.com/Lusso%20Roma)
-- [Fablabs](https://www.fablabs.io/users/lussoroma)
-- [Matters](https://matters.town/@lussoroma)
+## Un archivio pubblico, non una lista di profili
 
-## Contribuire
-Se desideri contribuire al progetto o hai suggerimenti, sentiti libero di aprire una nuova issue o contattarci direttamente via email.
+Nel tempo, una presenza online può accumulare collegamenti, account e descrizioni che non rappresentano più il progetto. Aggiungere indirizzi senza criterio non rende una pagina più utile: spesso produce soltanto rumore e rende difficile capire quali informazioni siano ancora attuali.
 
-Grazie per il tuo interesse in Escort Roma!
+Per questo la pagina è stata semplificata. Restano il contesto, l'identità visiva e pochi riferimenti selezionati. Sono stati eliminati elenchi estesi di social network, recapiti non necessari e formulazioni commerciali che non aggiungevano informazioni concrete.
+
+## Coerenza prima della quantità
+
+Una pagina credibile dovrebbe permettere al lettore di riconoscere subito il tema, la provenienza dei materiali e la destinazione dei collegamenti. Titoli, immagini e descrizioni devono raccontare la stessa storia, senza cambiare tono da una sezione all'altra.
+
+Il [repository Donne Roma](https://github.com/lussoroma/Donne-Roma) conserva la copertina, i materiali di presentazione e i riferimenti utilizzati dal progetto. La struttura rimane volutamente semplice: non si tratta di software, ma di un piccolo archivio pubblico che può essere consultato e aggiornato senza creare pagine duplicate o difficili da mantenere.
+
+## Orientarsi con discrezione
+
+La discrezione online non dipende da parole solenni, ma da scelte pratiche. Significa evitare informazioni personali superflue, non pubblicare recapiti che non servono alla consultazione e distinguere chiaramente il contenuto editoriale dai collegamenti esterni.
+
+Chi desidera approfondire il tema può consultare [una selezione dedicata alle donne a Roma](https://www.escorta.com/escorts/donna/roma1). Il collegamento è inserito come riferimento contestuale, senza ripetizioni e senza trasformare questa pagina in un elenco commerciale.
+
+## Un progetto che resta aggiornabile
+
+Le pagine pubbliche hanno valore soltanto quando possono essere mantenute nel tempo. Per questo ogni nuovo collegamento dovrebbe essere aggiunto solo dopo una verifica: la destinazione deve essere attiva, coerente con il testo e realmente utile a chi legge.
+
+Lo stesso criterio vale per immagini e descrizioni. Se un elemento non rappresenta più il progetto, viene rimosso invece di essere conservato per abitudine. In questo modo la pagina rimane compatta e comprensibile anche dopo futuri aggiornamenti.
+
+Questa wiki accompagna il repository principale e ne segue la stessa direzione editoriale: meno rumore, più coerenza e informazioni che possono essere controllate direttamente.
+
+---
+
+_Ultimo aggiornamento: luglio 2026._
