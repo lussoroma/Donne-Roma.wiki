@@ -20,7 +20,7 @@ Il [repository Donne Roma](https://github.com/lussoroma/Donne-Roma) conserva la 
 
 La discrezione online non dipende da parole solenni, ma da scelte pratiche. Significa evitare informazioni personali superflue, non pubblicare recapiti che non servono alla consultazione e distinguere chiaramente il contenuto editoriale dai collegamenti esterni.
 
-Chi desidera approfondire il tema può consultare [una selezione dedicata alle donne a Roma](https://www.escorta.com/escorts/donna/roma1). Il collegamento è inserito come riferimento contestuale, senza ripetizioni e senza trasformare questa pagina in un elenco commerciale.
+Chi desidera approfondire il tema può consultare [una selezione di profili femminili a Roma](https://www.escorta.com/escorts/donna/roma1). Il collegamento è inserito come riferimento contestuale, senza ripetizioni e senza trasformare questa pagina in un elenco commerciale.
 
 ## Un progetto che resta aggiornabile
 
